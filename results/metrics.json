@@ -1,0 +1,524 @@
+{
+  "cleaning": {
+    "dropped_overlap_COMPANY": 56,
+    "kept": 3085,
+    "dropped_overlap_SKILLS": 12,
+    "dropped_overlap_COLLEGE": 2,
+    "dropped_overlap_DESIGNATION": 9,
+    "moved_offset": 217,
+    "dropped_unknown_label": 4,
+    "dropped_overlap_EMAIL": 1,
+    "dropped_overlap_LOCATION": 9,
+    "dropped_overlap_GRAD_YEAR": 4,
+    "dropped_overlap_YEARS_EXP": 4,
+    "dropped_bad_offset": 4
+  },
+  "resumes": 200,
+  "gold_spans_by_type": {
+    "NAME": 205,
+    "DESIGNATION": 458,
+    "COMPANY": 616,
+    "SKILLS": 397,
+    "LOCATION": 372,
+    "COLLEGE": 287,
+    "DEGREE": 267,
+    "EMAIL": 228,
+    "GRAD_YEAR": 217,
+    "YEARS_EXP": 38
+  },
+  "per_fold": [
+    {
+      "fold": 0,
+      "resumes": 40,
+      "baseline_f1": 0.3075,
+      "roberta_f1": 0.5404
+    },
+    {
+      "fold": 1,
+      "resumes": 40,
+      "baseline_f1": 0.2833,
+      "roberta_f1": 0.5487
+    },
+    {
+      "fold": 2,
+      "resumes": 40,
+      "baseline_f1": 0.3681,
+      "roberta_f1": 0.5794
+    },
+    {
+      "fold": 3,
+      "resumes": 40,
+      "baseline_f1": 0.2597,
+      "roberta_f1": 0.5426
+    },
+    {
+      "fold": 4,
+      "resumes": 40,
+      "baseline_f1": 0.3457,
+      "roberta_f1": 0.5579
+    }
+  ],
+  "train_sec_per_fold": [
+    197.8,
+    201.7,
+    197.4,
+    182.0,
+    197.3
+  ],
+  "tokenisation_ceiling_strict": {
+    "precision": 0.9964,
+    "recall": 0.9964,
+    "f1": 0.9964,
+    "tp": 3074,
+    "fp": 11,
+    "fn": 11
+  },
+  "baseline": {
+    "strict": {
+      "NAME": {
+        "precision": 0.99,
+        "recall": 0.9659,
+        "f1": 0.9778,
+        "tp": 198,
+        "fp": 2,
+        "fn": 7
+      },
+      "DESIGNATION": {
+        "precision": 0.2073,
+        "recall": 0.3581,
+        "f1": 0.2626,
+        "tp": 164,
+        "fp": 627,
+        "fn": 294
+      },
+      "COMPANY": {
+        "precision": 0.2423,
+        "recall": 0.5779,
+        "f1": 0.3415,
+        "tp": 356,
+        "fp": 1113,
+        "fn": 260
+      },
+      "SKILLS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 397
+      },
+      "LOCATION": {
+        "precision": 0.1227,
+        "recall": 0.2984,
+        "f1": 0.1738,
+        "tp": 111,
+        "fp": 794,
+        "fn": 261
+      },
+      "COLLEGE": {
+        "precision": 0.1422,
+        "recall": 0.1115,
+        "f1": 0.125,
+        "tp": 32,
+        "fp": 193,
+        "fn": 255
+      },
+      "DEGREE": {
+        "precision": 0.1916,
+        "recall": 0.2921,
+        "f1": 0.2315,
+        "tp": 78,
+        "fp": 329,
+        "fn": 189
+      },
+      "EMAIL": {
+        "precision": 0.4215,
+        "recall": 0.7895,
+        "f1": 0.5496,
+        "tp": 180,
+        "fp": 247,
+        "fn": 48
+      },
+      "GRAD_YEAR": {
+        "precision": 0.3545,
+        "recall": 0.4378,
+        "f1": 0.3918,
+        "tp": 95,
+        "fp": 173,
+        "fn": 122
+      },
+      "YEARS_EXP": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 38
+      },
+      "micro": {
+        "precision": 0.2587,
+        "recall": 0.3935,
+        "f1": 0.3122,
+        "tp": 1214,
+        "fp": 3478,
+        "fn": 1871
+      }
+    },
+    "overlap": {
+      "NAME": {
+        "precision": 0.995,
+        "recall": 0.9707,
+        "f1": 0.9827,
+        "tp": 199,
+        "fp": 1,
+        "fn": 6
+      },
+      "DESIGNATION": {
+        "precision": 0.3401,
+        "recall": 0.5873,
+        "f1": 0.4307,
+        "tp": 269,
+        "fp": 522,
+        "fn": 189
+      },
+      "COMPANY": {
+        "precision": 0.354,
+        "recall": 0.8442,
+        "f1": 0.4988,
+        "tp": 520,
+        "fp": 949,
+        "fn": 96
+      },
+      "SKILLS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 397
+      },
+      "LOCATION": {
+        "precision": 0.2972,
+        "recall": 0.7231,
+        "f1": 0.4213,
+        "tp": 269,
+        "fp": 636,
+        "fn": 103
+      },
+      "COLLEGE": {
+        "precision": 0.4178,
+        "recall": 0.3275,
+        "f1": 0.3672,
+        "tp": 94,
+        "fp": 131,
+        "fn": 193
+      },
+      "DEGREE": {
+        "precision": 0.3956,
+        "recall": 0.603,
+        "f1": 0.4777,
+        "tp": 161,
+        "fp": 246,
+        "fn": 106
+      },
+      "EMAIL": {
+        "precision": 0.4309,
+        "recall": 0.807,
+        "f1": 0.5618,
+        "tp": 184,
+        "fp": 243,
+        "fn": 44
+      },
+      "GRAD_YEAR": {
+        "precision": 0.3545,
+        "recall": 0.4378,
+        "f1": 0.3918,
+        "tp": 95,
+        "fp": 173,
+        "fn": 122
+      },
+      "YEARS_EXP": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 38
+      },
+      "micro": {
+        "precision": 0.3817,
+        "recall": 0.5806,
+        "f1": 0.4606,
+        "tp": 1791,
+        "fp": 2901,
+        "fn": 1294
+      }
+    },
+    "fold_micro_f1_mean_sd": [
+      0.3129,
+      0.0396
+    ]
+  },
+  "roberta": {
+    "strict": {
+      "NAME": {
+        "precision": 0.9807,
+        "recall": 0.9902,
+        "f1": 0.9854,
+        "tp": 203,
+        "fp": 4,
+        "fn": 2
+      },
+      "DESIGNATION": {
+        "precision": 0.5289,
+        "recall": 0.6594,
+        "f1": 0.587,
+        "tp": 302,
+        "fp": 269,
+        "fn": 156
+      },
+      "COMPANY": {
+        "precision": 0.4259,
+        "recall": 0.5227,
+        "f1": 0.4694,
+        "tp": 322,
+        "fp": 434,
+        "fn": 294
+      },
+      "SKILLS": {
+        "precision": 0.1477,
+        "recall": 0.2091,
+        "f1": 0.1731,
+        "tp": 83,
+        "fp": 479,
+        "fn": 314
+      },
+      "LOCATION": {
+        "precision": 0.6275,
+        "recall": 0.7608,
+        "f1": 0.6877,
+        "tp": 283,
+        "fp": 168,
+        "fn": 89
+      },
+      "COLLEGE": {
+        "precision": 0.5894,
+        "recall": 0.7352,
+        "f1": 0.6543,
+        "tp": 211,
+        "fp": 147,
+        "fn": 76
+      },
+      "DEGREE": {
+        "precision": 0.7076,
+        "recall": 0.7978,
+        "f1": 0.75,
+        "tp": 213,
+        "fp": 88,
+        "fn": 54
+      },
+      "EMAIL": {
+        "precision": 0.5029,
+        "recall": 0.7544,
+        "f1": 0.6035,
+        "tp": 172,
+        "fp": 170,
+        "fn": 56
+      },
+      "GRAD_YEAR": {
+        "precision": 0.5069,
+        "recall": 0.5069,
+        "f1": 0.5069,
+        "tp": 110,
+        "fp": 107,
+        "fn": 107
+      },
+      "YEARS_EXP": {
+        "precision": 0.2051,
+        "recall": 0.2105,
+        "f1": 0.2078,
+        "tp": 8,
+        "fp": 31,
+        "fn": 30
+      },
+      "micro": {
+        "precision": 0.5013,
+        "recall": 0.6182,
+        "f1": 0.5536,
+        "tp": 1907,
+        "fp": 1897,
+        "fn": 1178
+      }
+    },
+    "overlap": {
+      "NAME": {
+        "precision": 0.9855,
+        "recall": 0.9951,
+        "f1": 0.9903,
+        "tp": 204,
+        "fp": 3,
+        "fn": 1
+      },
+      "DESIGNATION": {
+        "precision": 0.6743,
+        "recall": 0.8406,
+        "f1": 0.7483,
+        "tp": 385,
+        "fp": 186,
+        "fn": 73
+      },
+      "COMPANY": {
+        "precision": 0.5437,
+        "recall": 0.6672,
+        "f1": 0.5991,
+        "tp": 411,
+        "fp": 345,
+        "fn": 205
+      },
+      "SKILLS": {
+        "precision": 0.3594,
+        "recall": 0.5088,
+        "f1": 0.4213,
+        "tp": 202,
+        "fp": 360,
+        "fn": 195
+      },
+      "LOCATION": {
+        "precision": 0.7029,
+        "recall": 0.8522,
+        "f1": 0.7704,
+        "tp": 317,
+        "fp": 134,
+        "fn": 55
+      },
+      "COLLEGE": {
+        "precision": 0.7235,
+        "recall": 0.9024,
+        "f1": 0.8031,
+        "tp": 259,
+        "fp": 99,
+        "fn": 28
+      },
+      "DEGREE": {
+        "precision": 0.7774,
+        "recall": 0.8764,
+        "f1": 0.8239,
+        "tp": 234,
+        "fp": 67,
+        "fn": 33
+      },
+      "EMAIL": {
+        "precision": 0.6082,
+        "recall": 0.9123,
+        "f1": 0.7298,
+        "tp": 208,
+        "fp": 134,
+        "fn": 20
+      },
+      "GRAD_YEAR": {
+        "precision": 0.5069,
+        "recall": 0.5069,
+        "f1": 0.5069,
+        "tp": 110,
+        "fp": 107,
+        "fn": 107
+      },
+      "YEARS_EXP": {
+        "precision": 0.4359,
+        "recall": 0.4474,
+        "f1": 0.4416,
+        "tp": 17,
+        "fp": 22,
+        "fn": 21
+      },
+      "micro": {
+        "precision": 0.617,
+        "recall": 0.7608,
+        "f1": 0.6814,
+        "tp": 2347,
+        "fp": 1457,
+        "fn": 738
+      }
+    },
+    "fold_micro_f1_mean_sd": [
+      0.5538,
+      0.0142
+    ]
+  },
+  "roberta_false_positives": {
+    "total": 1897,
+    "same_text_as_a_labelled_span_in_that_resume": 115,
+    "share": 0.061
+  },
+  "label_audit": {
+    "NAME": {
+      "occurrences": 206,
+      "unlabelled": 2,
+      "unlabelled_share": 0.01
+    },
+    "EMAIL": {
+      "occurrences": 280,
+      "unlabelled": 51,
+      "unlabelled_share": 0.182
+    },
+    "COMPANY": {
+      "occurrences": 779,
+      "unlabelled": 98,
+      "unlabelled_share": 0.126
+    },
+    "DESIGNATION": {
+      "occurrences": 521,
+      "unlabelled": 51,
+      "unlabelled_share": 0.098
+    },
+    "LOCATION": {
+      "occurrences": 401,
+      "unlabelled": 18,
+      "unlabelled_share": 0.045
+    },
+    "COLLEGE": {
+      "occurrences": 294,
+      "unlabelled": 4,
+      "unlabelled_share": 0.014
+    },
+    "DEGREE": {
+      "occurrences": 268,
+      "unlabelled": 3,
+      "unlabelled_share": 0.011
+    }
+  },
+  "label_audit_examples": [
+    {
+      "type": "COMPANY",
+      "text": "Oracle Retail"
+    },
+    {
+      "type": "COMPANY",
+      "text": "Oracle Retail"
+    },
+    {
+      "type": "COMPANY",
+      "text": "State Street"
+    },
+    {
+      "type": "COMPANY",
+      "text": "State\nStreet"
+    },
+    {
+      "type": "COMPANY",
+      "text": "State Street"
+    },
+    {
+      "type": "EMAIL",
+      "text": "indeed.com/r/Jitendra-Babu/bc3ea69a183395ed"
+    },
+    {
+      "type": "COMPANY",
+      "text": "sap FICO"
+    },
+    {
+      "type": "COMPANY",
+      "text": "SAP\nFICO"
+    }
+  ]
+}
